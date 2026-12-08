@@ -1,4 +1,4 @@
-> **本 fork 定制版**：CarPlay（DiPlay）+ ICCOA（MiAuto）+ HiCar（OpenHC），已移除 Android Auto。改动说明与实测状态见 [MODIFICATIONS.md](MODIFICATIONS.md)。
+﻿> **本 fork 定制版**：CarPlay（DiPlay）+ ICCOA（MiAuto）+ HiCar（OpenHC），已移除 Android Auto；界面已汉化（简体中文）。改动说明与实测状态见 [MODIFICATIONS.md](MODIFICATIONS.md)。
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 # CarLink
 
-**CarPlay and Android Auto in one app, for any Android car stereo or tablet.**
+**CarPlay + ICCOA + HiCar 三引擎合一车机应用（DiPlay / MiAuto / OpenHC），Android Auto 已移除；界面已汉化（简体中文）。**
 
 [![Latest release](https://img.shields.io/github/v/release/F-e-n-y-x/CarLink?label=release)](https://github.com/F-e-n-y-x/CarLink/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/F-e-n-y-x/CarLink/total)](https://github.com/F-e-n-y-x/CarLink/releases)
@@ -25,16 +25,13 @@
 
 </div>
 
-Install CarLink on an Android car stereo, or on an Android tablet or phone used as the car's
-display. Plug in or connect your phone: an **iPhone gets CarPlay**, an **Android phone gets
-Android Auto**, by cable (USB) or wirelessly. CarLink works out which phone it is; there is
-nothing to choose.
+本 fork 在 [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink) 基础上整合三套投屏引擎，并移除 Android Auto：
 
-CarLink is generic: it is meant for any Android head unit or tablet, not one car brand. It
-combines two open-source engines, imported with their full history: **DiPlay** (CarPlay) and
-**DiAuto** (Android Auto), both written for BYD DiLink head units; their BYD-only features stay
-off unless you pick BYD as the car brand.
+- **CarPlay** — DiPlay 引擎；
+- **ICCOA**（小米 CarWith / OPPO Car+ / vivo Jovi InCar 等）— MiAuto 引擎；
+- **HiCar** — OpenHC 引擎。
 
+应用界面已汉化为简体中文。各引擎保留其原始许可证与署名，详见 [MODIFICATIONS.md](MODIFICATIONS.md)。
 <table>
   <tr>
     <td width="50%"><a href="docs/screenshots/home/home_ready-phone_car-landscape_dark.webp"><img src="docs/screenshots/home/home_ready-phone_car-landscape_dark.webp" alt="Home: ready to connect a known phone, with the phones list and the status line"></a><br><sub>Home: one question, your phones, and where each part stands</sub></td>
@@ -176,29 +173,16 @@ fails. **Settings › About** has **Check for updates** and turns the automatic 
 the official release updates itself; the only data sent is the request to GitHub's public API.
 Details: [user guide › Updates](docs/USER_GUIDE.md#updates).
 
-## What works and what's tested
+## 本分支实测状态
 
-What CarLink supports:
+| 投屏方式 | 引擎 | 实测结果 |
+| --- | --- | --- |
+| **CarPlay**（iPhone） | DiPlay | 已连通可用（iPhone 13） |
+| **HiCar**（华为/荣耀手机） | OpenHC | 连接可用（荣耀 30 Pro+） |
+| **ICCOA**（小米 / OPPO / vivo 等） | MiAuto | 暂无测试设备，**尚未实测** |
+| Android Auto | DiAuto | 本版本已移除 |
 
-| | Over USB | Wirelessly |
-|---|---|---|
-| **CarPlay** (iPhone) | yes | yes: Wi-Fi Direct (default), the car's own hotspot, or the same Wi-Fi network (opt-in) |
-| **Android Auto** (Android phone) | yes | yes: Wi-Fi Direct (default) or the same Wi-Fi network (opt-in) |
-
-Proven on a real device, so far one: a Redmi Pad Pro 5G (Android 16) with an iPhone and a
-Samsung Galaxy S25 Ultra, 2026-10-09:
-
-- CarPlay over USB (about 3.4 s from plug-in to picture), Android Auto over USB (about 3.8 s),
-  Android Auto over Wi-Fi Direct (about 5 s) and CarPlay over Wi-Fi Direct (about 16-20 s,
-  mostly paging the iPhone over Bluetooth), and Android Auto over the same Wi-Fi network;
-- CarPlay over the same Wi-Fi network failed on that router (it does not pass mDNS between
-  clients; see [known limits](docs/USER_GUIDE.md#known-limits)).
-
-**Not tested yet:** the car-hotspot path (the tablet has no car to join), other head units and
-tablets, and Android 7.1-9.
-**The signed 1.0.0 release build has not been tested on a device yet**; the results above come
-from development builds of the same code. This README will say so when it has been. Reports from
-other head units are very welcome.
+> 上游 README 中 Redmi Pad Pro 5G / Galaxy S25 Ultra 的测试记录为上游作者结论，不代表本分支。其他车机与手机的实测反馈欢迎提交 Issue。
 
 ## FAQ
 
