@@ -4,6 +4,8 @@
 
 本仓库由上游 [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink) fork 而来，在原 CarPlay + Android Auto 合一应用的基础上，整合三套投屏引擎，并移除 Android Auto。
 
+- 界面汉化：应用 UI 已译为简体中文。
+
 ## 引擎构成
 
 | 投屏方式 | 引擎 | 上游来源 | 许可证 |
