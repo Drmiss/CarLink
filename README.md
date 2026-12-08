@@ -1,3 +1,5 @@
+> **本 fork 定制版**：CarPlay（DiPlay）+ ICCOA（MiAuto）+ HiCar（OpenHC），已移除 Android Auto。改动说明与实测状态见 [MODIFICATIONS.md](MODIFICATIONS.md)。
+
 <div align="center">
 
 <picture>
