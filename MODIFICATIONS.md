@@ -24,9 +24,9 @@
 ## 版本信息
 
 - 包名：`com.carlink.app.hudtest`
-- versionName：`1.0.18-hud-test`，versionCode：`10018`
+- versionName：`1.0.36-hud-test`，versionCode：`10036`
 - 最低 Android：API 25（Android 7.1+）
-- 发布标签：`v1.0.18`
+- 发布标签：`v1.0.36`
 
 ## 源码与构建说明
 
