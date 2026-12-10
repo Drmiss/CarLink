@@ -6,20 +6,26 @@
 
 - 界面汉化：应用 UI 已译为简体中文。
 
-## 引擎构成
-
-| 投屏方式 | 引擎 | 上游来源 | 许可证 |
-| --- | --- | --- | --- |
-| CarPlay | DiPlay（`com.shilapi.xcertplay`） | 上游 CarLink `vendor/diplay` | AGPL-3.0 |
-| ICCOA（小米 CarWith / OPPO Car+ / vivo Jovi InCar 等） | MiAuto | [PiggyBackBayonet/MiAuto](https://github.com/PiggyBackBayonet/MiAuto)（基于 DiAuto Pro） | AGPL-3.0 |
-| HiCar | OpenHC | [GGBondLab/OpenHC](https://github.com/GGBondLab/OpenHC) | GPL-3.0 |
-| Android Auto | DiAuto | **本版本已移除** | — |
-
 ## 实测状态
 
-- **CarPlay**：iPhone 13，已连通可用。
-- **HiCar**：荣耀 30 Pro+，连接可用。
+- **实测车机**：鼎微 **TS18** 安卓车机。
+- **CarPlay**：iPhone 13，TS18 实车机已连通、**正常使用**。
+- **HiCar**：荣耀 30 Pro+，TS18 实车机连接可用、**正常使用**。
 - **ICCOA**：暂无对应测试设备，**尚未实测**。
+
+## 合并的上游作者与引擎包
+
+本包由下列开源项目合并而成，各引擎保留其原始作者署名、许可证与版权声明。
+
+| 投屏方式 | 本包引擎 | 上游作者 / 仓库 | 派生脉络 | 许可证 |
+| --- | --- | --- | --- | --- |
+| CarPlay | **DiPlay**（`com.shilapi.xcertplay`） | [shihabal3amri/DiPlay](https://github.com/shihabal3amri/DiPlay)，基于 [shilapi/xcertplay](https://github.com/shilapi/xcertplay) | 经上游 CarLink `vendor/diplay` 引入 | GPL-3.0 |
+| ICCOA（小米 CarWith / OPPO Car+ / vivo Jovi InCar 等） | **MiAuto** | [PiggyBackBayonet/MiAuto](https://github.com/PiggyBackBayonet/MiAuto) | 基座 [zutaozhong-hash/DiAuto-Pro](https://github.com/zutaozhong-hash/DiAuto-Pro) → [shihabal3amri/DiAuto](https://github.com/shihabal3amri/DiAuto) → [andreknieriem/open-headunit](https://github.com/andreknieriem/open-headunit) → [Michael Reid](https://github.com/mikereidis/headunit)；另借鉴 [guo-zhc/MiAuto](https://gitee.com/guo-zhc/MiAuto) 的两项修复 | AGPL-3.0 |
+| HiCar | **OpenHC** | [GGBondLab/OpenHC](https://github.com/GGBondLab/OpenHC) | 独立开源 HiCar 安卓车机端 | GPL-3.0 |
+| Android Auto | **DiAuto** | [shihabal3amri/DiAuto](https://github.com/shihabal3amri/DiAuto) | fork of Open Headunit（andreknieriem），基于 Headunit Revived 与 Michael Reid 的 headunit | **本版本已移除** |
+| 整合基座 | **CarLink** | [F-e-n-y-x/CarLink](https://github.com/F-e-n-y-x/CarLink) | 本 fork 即基于该仓库 | AGPL-3.0 |
+
+> 说明：MiAuto 内的 ICCOA 协议 SDK（`icar-sdk.dex`）为第三方专有二进制 blob，未在本仓库内再分发；详见 MiAuto 上游 `app/libs/README.md`。
 
 ## 版本信息
 
@@ -89,7 +95,7 @@
 
 ## 许可证
 
-本衍生作品遵循上游 AGPL-3.0；引用的 MiAuto 为 AGPL-3.0、OpenHC 为 GPL-3.0。分发本程序时请保留上述许可证与版权声明。
+本衍生作品遵循上游 AGPL-3.0；DiPlay / OpenHC 为 GPL-3.0，MiAuto / DiAuto 为 AGPL-3.0。分发本程序时请保留上述许可证与版权声明。
 
 ## 免责说明
 
