@@ -177,12 +177,13 @@ Details: [user guide › Updates](docs/USER_GUIDE.md#updates).
 
 | 投屏方式 | 引擎 | 实测结果 |
 | --- | --- | --- |
-| **CarPlay**（iPhone） | DiPlay | 已连通可用（iPhone 13） |
-| **HiCar**（华为/荣耀手机） | OpenHC | 连接可用（荣耀 30 Pro+） |
+| **CarPlay**（iPhone） | DiPlay | 鼎微 TS18 实车机，iPhone 13 已连通、正常使用 |
+| **HiCar**（华为/荣耀手机） | OpenHC | 鼎微 TS18 实车机，荣耀 30 Pro+ 连接可用、正常使用 |
 | **ICCOA**（小米 / OPPO / vivo 等） | MiAuto | 暂无测试设备，**尚未实测** |
 | Android Auto | DiAuto | 本版本已移除 |
 
 > 上游 README 中 Redmi Pad Pro 5G / Galaxy S25 Ultra 的测试记录为上游作者结论，不代表本分支。其他车机与手机的实测反馈欢迎提交 Issue。
+> 本分支合并的上游引擎与作者署名（DiPlay / MiAuto / OpenHC / DiAuto 及其派生脉络）见 [MODIFICATIONS.md](MODIFICATIONS.md)。
 
 ## FAQ
 
