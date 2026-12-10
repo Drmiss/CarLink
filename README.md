@@ -61,9 +61,10 @@
 
 ## 安装
 
-- **要求**：Android 7.1（API 25）及以上；ARM（`arm64-v8a` / `armeabi-v7a`）或 Intel（`x86`）。应用装在**车机或平板**上，不要装到手机上。
+- **要求**：Android 7.1（API 25）及以上；ARM（`arm64-v8a` / `armeabi-v7a`）或 Intel（`x86`）。手机、平板、车机均可安装，安装不受机型限制。
+- **使用角色**：本应用是投屏**接收端**（车机端），日常使用装在车机或平板上；手机通常作为投屏发起端（CarPlay / HiCar / ICCOA 源）。装在手机上也能安装运行，但此时它充当接收端，需要另一台设备作为投屏源，单台手机无法自投自。
 - 到 [Releases](https://github.com/Drmiss/CarLink/releases) 下载全包 APK（内含 `arm64-v8a` / `armeabi-v7a` / `x86` / `x86_64`）；首次安装允许浏览器/文件管理器的「未知来源」权限。
-- 手机配对：CarPlay 用 iPhone；HiCar 用华为/荣耀手机；ICCOA 用小米 / OPPO / vivo 等。有线直接插线；无线先在手机蓝牙与 Wi-Fi 开启状态下配对一次。
+- 配对：CarPlay 用 iPhone；HiCar 用华为/荣耀手机；ICCOA 用小米 / OPPO / vivo 等。有线直接插线；无线先在手机蓝牙与 Wi-Fi 开启状态下配对一次。
 - 安装包校验：每个 Release 页提供对应 APK 的 SHA-256，可在安装前核对。
 
 ## 版本与更新
