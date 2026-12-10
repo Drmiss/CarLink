@@ -71,6 +71,14 @@
 
 当前最新版本为 **v1.0.76**；历史版本、各版本修复清单与安装包见 [Releases](https://github.com/Drmiss/CarLink/releases)。应用内更新检查本仓库的 Releases。
 
+## 赞助（微信支付）
+
+如果本项目对你有帮助，欢迎自愿赞助，用于后续维护与测试硬件；赞助与软件功能无关，不构成任何服务承诺。
+
+<div align="center">
+  <img src="assets/wechat-pay-qr.png" width="240" alt="微信支付收款码">
+</div>
+
 ## CarPlay 提示
 
 > [!WARNING]
@@ -85,3 +93,4 @@
 ## 免责与商标
 
 本软件为实验性质，使用风险自负；行车过程中请勿操作车机。CarPlay 是 Apple Inc. 商标；Android Auto、Google 相关名称归 Google LLC；CarWith、Car+、Jovi InCar、HiCar 等为各自所有者商标。本项目与 Apple、Google、华为、小米、OPPO、vivo、ICCOA、BYD 等无隶属、授权或背书关系。
+
