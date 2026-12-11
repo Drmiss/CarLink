@@ -163,6 +163,14 @@
 - **1.0.92 记忆回落**：上次连接的手机不在车上时，会先按记忆起它的引擎、约 20 s 失败，需在 Home 手动点另一台；后续可加「等待超时自动回落」。
 - 本阶段结论为编译 + 静态逐条核对；本机 Robolectric 单元测试环境跑不起来，未计入测试全绿。
 
+### 审计待办（1.0.88 全盘审计列出，1.0.92 清单/代码尚未处理）
+
+- ICCOA 停止流程只靠 1.5 s 定时器硬放行，未确认引擎回到 IDLE。
+- CarPlay 切走最坏等待约 20 s 黑屏。
+- 宿主/核心层暂无 UncaughtException 全局兜底。
+- 清单残留（1.0.92 已复核）：debug 组件 `EvDebugReceiver` 导出；`StandaloneHudDemoActivity` / `HudStatusReceiver` 演示组件仍在；`SystemEventReceiver` 导出且未校验配对状态。
+- 四个 `com.share.connect.*` 服务（`ShareLinkService`、`ble.BluetoothLeService`、`wifiap.WifiApService`、`wifip2p.WifiP2pService`）缺 `foregroundServiceType`。
+
 ## 源码与构建说明
 
 - 仓库内保留上游 CarLink 的可编译 Gradle 工程结构；三份引擎的源码未直接纳入本仓库，分别见上方上游链接。
