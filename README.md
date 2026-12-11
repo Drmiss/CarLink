@@ -69,7 +69,7 @@
 
 ## 版本与更新
 
-当前最新版本为 **v1.0.76**；历史版本、各版本修复清单与安装包见 [Releases](https://github.com/Drmiss/CarLink/releases)。应用内更新检查本仓库的 Releases。
+已发布安装包见 [Releases](https://github.com/Drmiss/CarLink/releases)（最新 v1.0.76）；逐版本修复清单与内部构建指纹见 [MODIFICATIONS.md](MODIFICATIONS.md)。应用内更新检查本仓库的 Releases。
 
 ## 赞助（微信支付）
 
